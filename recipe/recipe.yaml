@@ -11,6 +11,12 @@ package:
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
   sha256: b1b4bf2de8f87f6221f5c424f36c2b97b37c5ff2d57d896bd7abcfeec4f7f680
+  patches:
+    # Backport https://git.ligo.org/lscsoft/pyring/-/merge_requests/95
+    - 0001-refactor-pyproject.toml-move-dependencies-to-one-per.patch
+    - 0002-refactor-cython-remove-unnecessary-cython-runtime-de.patch
+    # Remove lalsuite from Python requirements, we declare specific subpackages below
+    - 0003-conda-remove-lalsuite-from-Python-requirements.patch
 
 build:
   number: 1
@@ -44,14 +50,15 @@ requirements:
   run:
     - corner
     - cpnest
-    - cython
     - filelock
     - gwpy
     - h5py
-    - lalsuite
     - matplotlib-base
     - numpy
     - python
+    - python-lal
+    - python-lalinference
+    - python-lalsimulation
     - scipy
     - seaborn-base
 
