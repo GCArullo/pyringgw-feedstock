@@ -50,8 +50,7 @@ requirements:
     - h5py
     - lalsuite
     - matplotlib-base
-    - numpy <2.4
-    - pesummary
+    - numpy
     - python
     - scipy
     - seaborn-base
