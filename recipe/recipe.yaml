@@ -13,7 +13,7 @@ source:
   sha256: b1b4bf2de8f87f6221f5c424f36c2b97b37c5ff2d57d896bd7abcfeec4f7f680
 
 build:
-  number: 0
+  number: 1
   python:
     entry_points:
       - pyRing = pyRing.pyRing:main
@@ -23,7 +23,6 @@ build:
     - ${{ PYTHON }} -m pip install . -vv
   skip:
     - win
-    - match(python, ">=3.14")
 
 requirements:
   build:
