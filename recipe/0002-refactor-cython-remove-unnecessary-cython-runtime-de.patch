@@ -1,0 +1,28 @@
+From 23f59290a66c4c22066865382dd4f01e9a4daab5 Mon Sep 17 00:00:00 2001
+From: Duncan Macleod <macleoddm@cardiff.ac.uk>
+Date: Thu, 17 Dec 2026 17:23:33 +0000
+Subject: [PATCH 2/3] refactor(cython): remove unnecessary cython runtime
+ dependency
+
+This is used for the build and is not needed at runtime
+
+(cherry picked from commit 25cf62e2631ed3e468db8f34b15f3d70b0974c0a)
+---
+ pyproject.toml | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 39b5f73..9545611 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -6,7 +6,6 @@ dynamic=['version', 'readme']
+ dependencies=[
+     'corner',
+     'cpnest',
+-    'cython',
+     'filelock',
+     'gwpy',
+     'h5py',
+-- 
+2.47.3
+

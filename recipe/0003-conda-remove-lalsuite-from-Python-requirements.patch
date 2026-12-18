@@ -1,0 +1,25 @@
+From db674d6a10e3989ce790f72a85b6d5d9bbbf1da3 Mon Sep 17 00:00:00 2001
+From: Duncan Macleod <macleoddm@cardiff.ac.uk>
+Date: Thu, 17 Dec 2026 17:26:55 +0000
+Subject: [PATCH 3/3] conda: remove lalsuite from Python requirements
+
+The conda package can depend on the specific subpackages that are actually used
+---
+ pyproject.toml | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 9545611..d2bdb3b 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -9,7 +9,6 @@ dependencies=[
+     'filelock',
+     'gwpy',
+     'h5py',
+-    'lalsuite',
+     'matplotlib',
+     'numpy',
+     'scipy',
+-- 
+2.47.3
+
